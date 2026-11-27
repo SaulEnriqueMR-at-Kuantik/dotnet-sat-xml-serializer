@@ -4,10 +4,12 @@ using KPac.Domain.Mapping.JsonConverter;
 using KPac.Domain.Mapping.Xml.Comprobante.Complementos.Impuestoslocales;
 using KpacModels.Shared.Models.Comprobante.Complementos.Cartaporte;
 using KpacModels.Shared.Models.Comprobante.Complementos.Comercioexterior;
+using KpacModels.Shared.Models.Comprobante.Complementos.Donatorias;
 using KpacModels.Shared.Models.Comprobante.Complementos.LeyendasFiscales;
 using KpacModels.Shared.Models.Comprobante.Complementos.Nomina;
 using KpacModels.Shared.Models.Comprobante.Complementos.Pagos;
 using KpacModels.Shared.Models.Constants;
+using KpacModels.Shared.Models.JsonConverter;
 using KpacModels.Shared.Models.TimbreFiscalDigital;
 
 namespace KpacModels.Shared.Models.Comprobante;
@@ -67,4 +69,14 @@ public class Complemento
     public List<LeyendasFiscales10>? LeyendasFiscales { get; set; }
 
     public bool ShouldSerializeLeyendasFiscales() => LeyendasFiscales != null && LeyendasFiscales.Count > 0;
+    
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    [Newtonsoft.Json.JsonConverter(typeof(DonatariasConverter))]
+    [JsonPropertyName("Donatarias")]
+    [XmlElement(ElementName = "Donatarias", Namespace = Namespaces.Donatarias11)]
+    public List<Donatarias11>? Donatarias { get; set; }
+
+    public bool ShouldSerializeDonatarias() => Donatarias != null && Donatarias.Count > 0;
+
+    
 }

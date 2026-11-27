@@ -86,6 +86,12 @@ public static class NamespacesLocation
                 namespaces.Add("leyendasFisc", Namespaces.Leyendas10);
                 schemaLocations.Append(Namespaces.SchemaLeyendas);
             }
+            
+            if (complemento.Donatarias != null && complemento.Donatarias.Count() > 0)
+            {
+                namespaces.Add("donat", Namespaces.Donatarias11);
+                schemaLocations.Append(Namespaces.SchemaDonatarias11);
+            }
         }
         
         return (namespaces, schemaLocations.ToString());
