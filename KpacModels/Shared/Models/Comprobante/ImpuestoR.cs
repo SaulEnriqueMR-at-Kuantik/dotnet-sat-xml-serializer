@@ -1,8 +1,10 @@
 using System.Text.Json.Serialization;
 using System.Xml.Serialization;
+using MongoDB.Bson.Serialization.Attributes;
 
 namespace KpacModels.Shared.Models.Comprobante;
 
+[BsonIgnoreExtraElements]
 public class ImpuestoR
 {
     [XmlAttribute(AttributeName = "Impuesto")]
