@@ -1,0 +1,488 @@
+[
+  {
+    "Version": "4.0",
+    "Serie": "Serie",
+    "Folio": "189",
+    "Fecha": "2025-06-09T00:00:10",
+    "Sello": "qKoyHdclno+qs3nxDAJQc5xXE6iI5GRxz8+MVSpUu+NPKITSlxTi+rdiKpHz5jNgun3EtVgwfyk7cjqaToQDJ27RSH70uCnsGpyMFVrUOXGIomhypZdDY83L419LkG0tFmXUdPKdK+v8QqLbzYiLiKdqkF9I0wHsPFFUQEV0fBJk1qlkeCif3Qv2jpgBCfRLxUUMHwfwIxVhLCw1LDBLSx0n10R7DOVdnxUpJfb4sn+2vSmFbyjlFmKo1HkIhyn4L747Bt3jBqronbb/OLE5ZToENhLSvL5oSHDgf9BnkhlYy4kfkR4W3347rx5rez90eiT04WG3ZQ0akf7c5BTttQ==",
+    "FormaPago": "99",
+    "Certificado": "MIIFsDCCA5igAwIBAgIUMzAwMDEwMDAwMDA1MDAwMDM0MTYwDQYJKoZIhvcNAQELBQAwggErMQ8wDQYDVQQDDAZBQyBVQVQxLjAsBgNVBAoMJVNFUlZJQ0lPIERFIEFETUlOSVNUUkFDSU9OIFRSSUJVVEFSSUExGjAYBgNVBAsMEVNBVC1JRVMgQXV0aG9yaXR5MSgwJgYJKoZIhvcNAQkBFhlvc2Nhci5tYXJ0aW5lekBzYXQuZ29iLm14MR0wGwYDVQQJDBQzcmEgY2VycmFkYSBkZSBjYWxpejEOMAwGA1UEEQwFMDYzNzAxCzAJBgNVBAYTAk1YMRkwFwYDVQQIDBBDSVVEQUQgREUgTUVYSUNPMREwDwYDVQQHDAhDT1lPQUNBTjERMA8GA1UELRMIMi41LjQuNDUxJTAjBgkqhkiG9w0BCQITFnJlc3BvbnNhYmxlOiBBQ0RNQS1TQVQwHhcNMjMwNTE4MTE0MzUxWhcNMjcwNTE4MTE0MzUxWjCB1zEnMCUGA1UEAxMeRVNDVUVMQSBLRU1QRVIgVVJHQVRFIFNBIERFIENWMScwJQYDVQQpEx5FU0NVRUxBIEtFTVBFUiBVUkdBVEUgU0EgREUgQ1YxJzAlBgNVBAoTHkVTQ1VFTEEgS0VNUEVSIFVSR0FURSBTQSBERSBDVjElMCMGA1UELRMcRUtVOTAwMzE3M0M5IC8gVkFEQTgwMDkyN0RKMzEeMBwGA1UEBRMVIC8gVkFEQTgwMDkyN0hTUlNSTDA1MRMwEQYDVQQLEwpTdWN1cnNhbCAxMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAtmecO6n2GS0zL025gbHGQVxznPDICoXzR2uUngz4DqxVUC/w9cE6FxSiXm2ap8Gcjg7wmcZfm85EBaxCx/0J2u5CqnhzIoGCdhBPuhWQnIh5TLgj/X6uNquwZkKChbNe9aeFirU/JbyN7Egia9oKH9KZUsodiM/pWAH00PCtoKJ9OBcSHMq8Rqa3KKoBcfkg1ZrgueffwRLws9yOcRWLb02sDOPzGIm/jEFicVYt2Hw1qdRE5xmTZ7AGG0UHs+unkGjpCVeJ+BEBn0JPLWVvDKHZAQMj6s5Bku35+d/MyATkpOPsGT/VTnsouxekDfikJD1f7A1ZpJbqDpkJnss3vQIDAQABox0wGzAMBgNVHRMBAf8EAjAAMAsGA1UdDwQEAwIGwDANBgkqhkiG9w0BAQsFAAOCAgEAFaUgj5PqgvJigNMgtrdXZnbPfVBbukAbW4OGnUhNrA7SRAAfv2BSGk16PI0nBOr7qF2mItmBnjgEwk+DTv8Zr7w5qp7vleC6dIsZFNJoa6ZndrE/f7KO1CYruLXr5gwEkIyGfJ9NwyIagvHHMszzyHiSZIA850fWtbqtythpAliJ2jF35M5pNS+YTkRB+T6L/c6m00ymN3q9lT1rB03YywxrLreRSFZOSrbwWfg34EJbHfbFXpCSVYdJRfiVdvHnewN0r5fUlPtR9stQHyuqewzdkyb5jTTw02D2cUfL57vlPStBj7SEi3uOWvLrsiDnnCIxRMYJ2UA2ktDKHk+zWnsDmaeleSzonv2CHW42yXYPCvWi88oE1DJNYLNkIjua7MxAnkNZbScNw01A6zbLsZ3y8G6eEYnxSTRfwjd8EP4kdiHNJftm7Z4iRU7HOVh79/lRWB+gd171s3d/mI9kte3MRy6V8MMEMCAnMboGpaooYwgAmwclI2XZCczNWXfhaWe0ZS5PmytD/GDpXzkX0oEgY9K/uYo5V77NdZbGAjmyi8cE2B2ogvyaN2XfIInrZPgEffJ4AB7kFA2mwesdLOCh0BLD9itmCve3A1FGR4+stO2ANUoiI3w3Tv2yQSg4bjeDlJ08lXaaFCLW2peEXMXjQUk7fmpb5MNuOUTW6BE=",
+    "NoCertificado": "30001000000500003416",
+    "Subtotal": "1308.35",
+    "Descuento": "0.00",
+    "Moneda": "MXN",
+    "Total": "1517.69",
+    "TipoComprobante": "I",
+    "Exportacion": "01",
+    "MetodoPago": "PPD",
+    "LugarExpedicion": "44520",
+    "CfdisRelacionados": [
+      {
+        "UuidsRelacionados": [
+          {
+            "Uuid": "6c76a910-2115-4a2c-bf15-e67c1505dd21"
+          }
+        ],
+        "TipoRelacion": "01"
+      },
+      {
+        "UuidsRelacionados": [
+          {
+            "Uuid": "6c76a910-2115-4a2c-bf15-e67c1505bb22"
+          }
+        ],
+        "TipoRelacion": "02"
+      }
+    ],
+    "Emisor": {
+      "Rfc": "EKU9003173C9",
+      "Nombre": "ESCUELA KEMPER URGATE",
+      "RegimenFiscal": "601"
+    },
+    "Receptor": {
+      "Rfc": "XIA190128J61",
+      "Nombre": "XENON INDUSTRIAL ARTICLES",
+      "DomicilioFiscal": "76343",
+      "RegimenFiscal": "601",
+      "UsoCfdi": "G03"
+    },
+    "Conceptos": [
+      {
+        "ClaveProdServ": "84111506",
+        "NoIdentificacion": "1",
+        "Cantidad": "1",
+        "ClaveUnidad": "ACT",
+        "Unidad": "ACT",
+        "Descripcion": "84111506 DESCUENTOS Y BONIFICACIONES GAS NATURAL",
+        "ValorUnitario": "1308.35",
+        "Importe": "1308.35",
+        "Descuento": "0.00",
+        "ObjetoImpuesto": "02",
+        "Impuestos": {
+          "Traslados": [
+            {
+              "Base": "1308.350000",
+              "Impuesto": "002",
+              "TipoFactor": "Tasa",
+              "TasaOCuota": "0.160000",
+              "Importe": "209.34"
+            }
+          ],
+          "Retenciones": []
+        },
+        "InformacionAduanera": [],
+        "CuentaPredial": [],
+        "Parte": []
+      }
+    ],
+    "Impuestos": {
+      "Retenciones": [],
+      "Traslados": [
+        {
+          "Base": "1308.35",
+          "Impuesto": "002",
+          "TipoFactor": "Tasa",
+          "TasaOCuota": "0.160000",
+          "Importe": "209.34"
+        }
+      ],
+      "TotalImpuestosTrasladados": "209.34"
+    }
+  },
+  {
+    "Version": "4.0",
+    "Serie": "Serie",
+    "Folio": "Folio",
+    "Fecha": "2024-03-01T00:00:00",
+    "Sello": "bHtejtT2pqal3xW2N+rNG5Ye4rTyn5YfZhKSzx4gli/VRyGhECRxncmOaRpjPJJC/XUOb2VK+Ywa9w3Bu8uXdOgphQUJ9V45aSeyeEMaUyXc9uan6j7o6uITYCAcS1GJtOjn9ZDw/J4zsRph1ahrDD06P2w/Iqydjip8y0Y39iP/LccOdM3Ffy0FuiwPgScW3eXWP0r4WH2Dup2aU3Sk6+2X4TgcLaK+YXDsM0llNCKcgMyA85SprauiMjS+lq7tQZIEw5u2P/JFlyStRmUtI8gJEeUMRmFMIM8doZWIjLMGiu6WHbHqMBBqHEzCJw0TYJgPU3EGc4Iv5WluY366sw==",
+    "Certificado": "MIIFsDCCA5igAwIBAgIUMzAwMDEwMDAwMDA1MDAwMDM0MTYwDQYJKoZIhvcNAQELBQAwggErMQ8wDQYDVQQDDAZBQyBVQVQxLjAsBgNVBAoMJVNFUlZJQ0lPIERFIEFETUlOSVNUUkFDSU9OIFRSSUJVVEFSSUExGjAYBgNVBAsMEVNBVC1JRVMgQXV0aG9yaXR5MSgwJgYJKoZIhvcNAQkBFhlvc2Nhci5tYXJ0aW5lekBzYXQuZ29iLm14MR0wGwYDVQQJDBQzcmEgY2VycmFkYSBkZSBjYWxpejEOMAwGA1UEEQwFMDYzNzAxCzAJBgNVBAYTAk1YMRkwFwYDVQQIDBBDSVVEQUQgREUgTUVYSUNPMREwDwYDVQQHDAhDT1lPQUNBTjERMA8GA1UELRMIMi41LjQuNDUxJTAjBgkqhkiG9w0BCQITFnJlc3BvbnNhYmxlOiBBQ0RNQS1TQVQwHhcNMjMwNTE4MTE0MzUxWhcNMjcwNTE4MTE0MzUxWjCB1zEnMCUGA1UEAxMeRVNDVUVMQSBLRU1QRVIgVVJHQVRFIFNBIERFIENWMScwJQYDVQQpEx5FU0NVRUxBIEtFTVBFUiBVUkdBVEUgU0EgREUgQ1YxJzAlBgNVBAoTHkVTQ1VFTEEgS0VNUEVSIFVSR0FURSBTQSBERSBDVjElMCMGA1UELRMcRUtVOTAwMzE3M0M5IC8gVkFEQTgwMDkyN0RKMzEeMBwGA1UEBRMVIC8gVkFEQTgwMDkyN0hTUlNSTDA1MRMwEQYDVQQLEwpTdWN1cnNhbCAxMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAtmecO6n2GS0zL025gbHGQVxznPDICoXzR2uUngz4DqxVUC/w9cE6FxSiXm2ap8Gcjg7wmcZfm85EBaxCx/0J2u5CqnhzIoGCdhBPuhWQnIh5TLgj/X6uNquwZkKChbNe9aeFirU/JbyN7Egia9oKH9KZUsodiM/pWAH00PCtoKJ9OBcSHMq8Rqa3KKoBcfkg1ZrgueffwRLws9yOcRWLb02sDOPzGIm/jEFicVYt2Hw1qdRE5xmTZ7AGG0UHs+unkGjpCVeJ+BEBn0JPLWVvDKHZAQMj6s5Bku35+d/MyATkpOPsGT/VTnsouxekDfikJD1f7A1ZpJbqDpkJnss3vQIDAQABox0wGzAMBgNVHRMBAf8EAjAAMAsGA1UdDwQEAwIGwDANBgkqhkiG9w0BAQsFAAOCAgEAFaUgj5PqgvJigNMgtrdXZnbPfVBbukAbW4OGnUhNrA7SRAAfv2BSGk16PI0nBOr7qF2mItmBnjgEwk+DTv8Zr7w5qp7vleC6dIsZFNJoa6ZndrE/f7KO1CYruLXr5gwEkIyGfJ9NwyIagvHHMszzyHiSZIA850fWtbqtythpAliJ2jF35M5pNS+YTkRB+T6L/c6m00ymN3q9lT1rB03YywxrLreRSFZOSrbwWfg34EJbHfbFXpCSVYdJRfiVdvHnewN0r5fUlPtR9stQHyuqewzdkyb5jTTw02D2cUfL57vlPStBj7SEi3uOWvLrsiDnnCIxRMYJ2UA2ktDKHk+zWnsDmaeleSzonv2CHW42yXYPCvWi88oE1DJNYLNkIjua7MxAnkNZbScNw01A6zbLsZ3y8G6eEYnxSTRfwjd8EP4kdiHNJftm7Z4iRU7HOVh79/lRWB+gd171s3d/mI9kte3MRy6V8MMEMCAnMboGpaooYwgAmwclI2XZCczNWXfhaWe0ZS5PmytD/GDpXzkX0oEgY9K/uYo5V77NdZbGAjmyi8cE2B2ogvyaN2XfIInrZPgEffJ4AB7kFA2mwesdLOCh0BLD9itmCve3A1FGR4+stO2ANUoiI3w3Tv2yQSg4bjeDlJ08lXaaFCLW2peEXMXjQUk7fmpb5MNuOUTW6BE=",
+    "NoCertificado": "30001000000500003416",
+    "Subtotal": "5000",
+    "Descuento": "300",
+    "Moneda": "MXN",
+    "Total": "4700",
+    "TipoComprobante": "N",
+    "Exportacion": "01",
+    "MetodoPago": "PUE",
+    "LugarExpedicion": "20000",
+    "CfdisRelacionados": [],
+    "Emisor": {
+      "Rfc": "EKU9003173C9",
+      "Nombre": "ESCUELA KEMPER URGATE",
+      "RegimenFiscal": "601"
+    },
+    "Receptor": {
+      "Rfc": "XOJI740919U48",
+      "Nombre": "INGRID XODAR JIMENEZ",
+      "DomicilioFiscal": "76028",
+      "RegimenFiscal": "605",
+      "UsoCfdi": "CN01"
+    },
+    "Conceptos": [
+      {
+        "ClaveProdServ": "84111505",
+        "Cantidad": "1",
+        "ClaveUnidad": "ACT",
+        "Descripcion": "Pago de nómina",
+        "ValorUnitario": "5000.00",
+        "Importe": "5000.00",
+        "Descuento": "300",
+        "ObjetoImpuesto": "01",
+        "InformacionAduanera": [],
+        "CuentaPredial": [],
+        "Parte": []
+      }
+    ],
+    "Complemento": {
+      "TimbreFiscalDigital": {
+        "Version": "1.1",
+        "Uuid": "044b5746-289c-4b60-b905-bf9ffb1fce2e",
+        "FechaTimbrado": "2024-03-01T10:14:16",
+        "RfcProvCertif": "SPR190613I52",
+        "NoCertificadoSat": "30001000000500003456",
+        "SelloSat": "eWdKiFudBEakH9t7E1pklqa1bdEVHxt+zo9b6gHEQ7VHJadBzl5al1U/SGg1JArA11zrfCJEe/X4MYk9Ch5+ZA1hfMDuGCwbmHmz28NwawyLe2XCFuxig+7V8CanETavoqnf2G17b+zeoIAiMLzfyq883wlHggvx5UgCqLYUw3UgRUEKb+cYfE0J813XmllHPpyg2yHbfSH42UmUALQqYVyOfFhusthXmk4tn4F7pE++3A1UBLKNVwOobkxWFeGpqePRpWGUVQSxDAawy3UsmEhX+GyFcpcUTYpJLEGym5NZzXFowyvpJAcXIqV/bazxbfpzY+7sRXalYonMhYgEWA==",
+        "SelloCfd": "bHtejtT2pqal3xW2N+rNG5Ye4rTyn5YfZhKSzx4gli/VRyGhECRxncmOaRpjPJJC/XUOb2VK+Ywa9w3Bu8uXdOgphQUJ9V45aSeyeEMaUyXc9uan6j7o6uITYCAcS1GJtOjn9ZDw/J4zsRph1ahrDD06P2w/Iqydjip8y0Y39iP/LccOdM3Ffy0FuiwPgScW3eXWP0r4WH2Dup2aU3Sk6+2X4TgcLaK+YXDsM0llNCKcgMyA85SprauiMjS+lq7tQZIEw5u2P/JFlyStRmUtI8gJEeUMRmFMIM8doZWIjLMGiu6WHbHqMBBqHEzCJw0TYJgPU3EGc4Iv5WluY366sw=="
+      },
+      "Pagos": [],
+      "Nomina": [
+        {
+          "TipoNomina": "O",
+          "FechaPago": "2023-05-24",
+          "FechaInicialPago": "2023-05-09",
+          "FechaFinalPago": "2023-05-24",
+          "NumeroDiasPagados": "15",
+          "TotalPercepciones": "5000.0",
+          "TotalDeducciones": "300",
+          "Emisor": {
+            "RegistroPatronal": "B5510768108",
+            "RfcPatronOrigen": "URE180429TM6"
+          },
+          "Receptor": {
+            "Curp": "XEXX010101HNEXXXA4",
+            "NoSeguridadSocial": "000000",
+            "FechaInicioRelacionLaboral": "2015-01-01",
+            "Antiguedad": "P437W",
+            "TipoContrato": "01",
+            "TipoJornada": "01",
+            "TipoRegimen": "03",
+            "NoEmpleado": "120",
+            "Departamento": "Desarrollo",
+            "Puesto": "Ingeniero de Software",
+            "RiesgoPuesto": "1",
+            "PeriodicidadPago": "04",
+            "Banco": "002",
+            "CuentaBancaria": "1111111111",
+            "SalarioBaseCotizacion": "490.22",
+            "SalarioDiarioIntegrado": "146.47",
+            "ClaveEntidadFederativa": "JAL",
+            "Subcontratacion": []
+          },
+          "Percepciones": {
+            "TotalSueldos": "5000.0",
+            "TotalGravado": "2808.8",
+            "TotalExento": "2191.2",
+            "Percepcion": [
+              {
+                "Tipo": "001",
+                "Clave": "00500",
+                "Concepto": "Sueldos, Salarios Rayas y Jornales",
+                "ImporteGravado": "2808.8",
+                "ImporteExento": "2191.2",
+                "HorasExtra": []
+              }
+            ]
+          },
+          "Deducciones": {
+            "TotalOtrasDeducciones": "200",
+            "TotalImpuestosRetenidos": "100",
+            "Deduccion": [
+              {
+                "Tipo": "001",
+                "Clave": "00301",
+                "Concepto": "Seguridad Social",
+                "Importe": "200"
+              },
+              {
+                "Tipo": "002",
+                "Clave": "00302",
+                "Concepto": "ISR",
+                "Importe": "100"
+              }
+            ]
+          },
+          "OtrosPagos": [],
+          "Incapacidades": [
+            {
+              "Dias": "1",
+              "Tipo": "01"
+            }
+          ]
+        }
+      ],
+      "ImpuestosLocales": [],
+      "ComercioExterior": [],
+      "CartaPorte": [],
+      "LeyendasFiscales": [],
+      "Donatarias": []
+    }
+  },
+  {
+    "Version": "4.0",
+    "Serie": "Serie",
+    "Folio": "Folio",
+    "Fecha": "2024-04-29T00:00:00",
+    "Sello": "UJ6mDT6te34u81X4t/eoOvbTwLeixSZrr68YdcqIY8jJLgPWRvbMsEuDHu7Kw1mu3XMtyMO4z8s1aoErGNcSS0qR0MFXlOTJIjLYh/hNVPLg/3CyM+8a/nBEPbdhyONgz4JnYeo8Uzaq0HBaBp5jpB3u7/9hv1m8DihAz40otvcvy76VCtfdyLRxOB/K63XY5r0tlBg9OxXeJ+lcD0UzoNB6MvsCfGEIY7NRJyYpp1od3yjaQ6kmUW6nrqGr/EHeq/us1S5Z2JPPNNEpuKleKylcfXV3bccR6tD5kBIZ7LiKN3rk8ynLhr5lfav6jlPDSqDHVJIh7wIbC8sC53sScw==",
+    "Certificado": "MIIFsDCCA5igAwIBAgIUMzAwMDEwMDAwMDA1MDAwMDM0MTYwDQYJKoZIhvcNAQELBQAwggErMQ8wDQYDVQQDDAZBQyBVQVQxLjAsBgNVBAoMJVNFUlZJQ0lPIERFIEFETUlOSVNUUkFDSU9OIFRSSUJVVEFSSUExGjAYBgNVBAsMEVNBVC1JRVMgQXV0aG9yaXR5MSgwJgYJKoZIhvcNAQkBFhlvc2Nhci5tYXJ0aW5lekBzYXQuZ29iLm14MR0wGwYDVQQJDBQzcmEgY2VycmFkYSBkZSBjYWxpejEOMAwGA1UEEQwFMDYzNzAxCzAJBgNVBAYTAk1YMRkwFwYDVQQIDBBDSVVEQUQgREUgTUVYSUNPMREwDwYDVQQHDAhDT1lPQUNBTjERMA8GA1UELRMIMi41LjQuNDUxJTAjBgkqhkiG9w0BCQITFnJlc3BvbnNhYmxlOiBBQ0RNQS1TQVQwHhcNMjMwNTE4MTE0MzUxWhcNMjcwNTE4MTE0MzUxWjCB1zEnMCUGA1UEAxMeRVNDVUVMQSBLRU1QRVIgVVJHQVRFIFNBIERFIENWMScwJQYDVQQpEx5FU0NVRUxBIEtFTVBFUiBVUkdBVEUgU0EgREUgQ1YxJzAlBgNVBAoTHkVTQ1VFTEEgS0VNUEVSIFVSR0FURSBTQSBERSBDVjElMCMGA1UELRMcRUtVOTAwMzE3M0M5IC8gVkFEQTgwMDkyN0RKMzEeMBwGA1UEBRMVIC8gVkFEQTgwMDkyN0hTUlNSTDA1MRMwEQYDVQQLEwpTdWN1cnNhbCAxMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAtmecO6n2GS0zL025gbHGQVxznPDICoXzR2uUngz4DqxVUC/w9cE6FxSiXm2ap8Gcjg7wmcZfm85EBaxCx/0J2u5CqnhzIoGCdhBPuhWQnIh5TLgj/X6uNquwZkKChbNe9aeFirU/JbyN7Egia9oKH9KZUsodiM/pWAH00PCtoKJ9OBcSHMq8Rqa3KKoBcfkg1ZrgueffwRLws9yOcRWLb02sDOPzGIm/jEFicVYt2Hw1qdRE5xmTZ7AGG0UHs+unkGjpCVeJ+BEBn0JPLWVvDKHZAQMj6s5Bku35+d/MyATkpOPsGT/VTnsouxekDfikJD1f7A1ZpJbqDpkJnss3vQIDAQABox0wGzAMBgNVHRMBAf8EAjAAMAsGA1UdDwQEAwIGwDANBgkqhkiG9w0BAQsFAAOCAgEAFaUgj5PqgvJigNMgtrdXZnbPfVBbukAbW4OGnUhNrA7SRAAfv2BSGk16PI0nBOr7qF2mItmBnjgEwk+DTv8Zr7w5qp7vleC6dIsZFNJoa6ZndrE/f7KO1CYruLXr5gwEkIyGfJ9NwyIagvHHMszzyHiSZIA850fWtbqtythpAliJ2jF35M5pNS+YTkRB+T6L/c6m00ymN3q9lT1rB03YywxrLreRSFZOSrbwWfg34EJbHfbFXpCSVYdJRfiVdvHnewN0r5fUlPtR9stQHyuqewzdkyb5jTTw02D2cUfL57vlPStBj7SEi3uOWvLrsiDnnCIxRMYJ2UA2ktDKHk+zWnsDmaeleSzonv2CHW42yXYPCvWi88oE1DJNYLNkIjua7MxAnkNZbScNw01A6zbLsZ3y8G6eEYnxSTRfwjd8EP4kdiHNJftm7Z4iRU7HOVh79/lRWB+gd171s3d/mI9kte3MRy6V8MMEMCAnMboGpaooYwgAmwclI2XZCczNWXfhaWe0ZS5PmytD/GDpXzkX0oEgY9K/uYo5V77NdZbGAjmyi8cE2B2ogvyaN2XfIInrZPgEffJ4AB7kFA2mwesdLOCh0BLD9itmCve3A1FGR4+stO2ANUoiI3w3Tv2yQSg4bjeDlJ08lXaaFCLW2peEXMXjQUk7fmpb5MNuOUTW6BE=",
+    "NoCertificado": "30001000000500003416",
+    "Subtotal": "0",
+    "Moneda": "XXX",
+    "Total": "0",
+    "TipoComprobante": "P",
+    "Exportacion": "01",
+    "LugarExpedicion": "42060",
+    "CfdisRelacionados": [],
+    "Emisor": {
+      "Rfc": "EKU9003173C9",
+      "Nombre": "ESCUELA KEMPER URGATE",
+      "RegimenFiscal": "601"
+    },
+    "Receptor": {
+      "Rfc": "URE180429TM6",
+      "Nombre": "UNIVERSIDAD ROBOTICA ESPAÑOLA",
+      "DomicilioFiscal": "86991",
+      "RegimenFiscal": "601",
+      "UsoCfdi": "CP01"
+    },
+    "Conceptos": [
+      {
+        "ClaveProdServ": "84111506",
+        "Cantidad": "1",
+        "ClaveUnidad": "ACT",
+        "Descripcion": "Pago",
+        "ValorUnitario": "0",
+        "Importe": "0",
+        "ObjetoImpuesto": "01",
+        "InformacionAduanera": [],
+        "CuentaPredial": [],
+        "Parte": []
+      }
+    ],
+    "Complemento": {
+      "TimbreFiscalDigital": {
+        "Version": "1.1",
+        "Uuid": "58752441-2adf-4a21-83a1-47fc99944a16",
+        "FechaTimbrado": "2024-04-29T13:01:52",
+        "RfcProvCertif": "SPR190613I52",
+        "NoCertificadoSat": "30001000000500003456",
+        "SelloSat": "Ouyl/7DUwBHmG3nQnHJ7VxTS5PMIsPZwJjGKm5JZSexlSFsTo/ixGdHeI4UcerWvP6QNu727jJYNJmoAqZaB1qFIMM38YILrCgb/R37mx8zaWsFQzCL/jHj2ANDCqUErI5AfqcddkvS/Dsgr1k8QngN9wcuhUbYH9ls5Nq/iOo1rWFLLSZlkkgikCVJs8HJmez/Fbp2/cLGsxrfvq9+I12wuz+G+ncgZ3qM82a/Adgtmt1fjLahbG1WKd5ANEox1jhXHfp9A/+uLjnfj+jUFd5Fp8OBuuKnfxpT3mJaFqhty/wVw/y3cA45dHc/B49W1yUS1+4KVpvDlOj3gplXOgg==",
+        "SelloCfd": "UJ6mDT6te34u81X4t/eoOvbTwLeixSZrr68YdcqIY8jJLgPWRvbMsEuDHu7Kw1mu3XMtyMO4z8s1aoErGNcSS0qR0MFXlOTJIjLYh/hNVPLg/3CyM+8a/nBEPbdhyONgz4JnYeo8Uzaq0HBaBp5jpB3u7/9hv1m8DihAz40otvcvy76VCtfdyLRxOB/K63XY5r0tlBg9OxXeJ+lcD0UzoNB6MvsCfGEIY7NRJyYpp1od3yjaQ6kmUW6nrqGr/EHeq/us1S5Z2JPPNNEpuKleKylcfXV3bccR6tD5kBIZ7LiKN3rk8ynLhr5lfav6jlPDSqDHVJIh7wIbC8sC53sScw=="
+      },
+      "Pagos": [
+        {
+          "Version": "2.0",
+          "Totales": {
+            "TotalTrasladosBaseIva16": "794.16",
+            "TotalTrasladosImpuestoIva16": "127.06",
+            "MontoTotalPagos": "940.91"
+          },
+          "Pago": [
+            {
+              "FechaPago": "2022-01-31T17:49:04",
+              "FormaPago": "03",
+              "Moneda": "MXN",
+              "TipoCambio": "1",
+              "Monto": "921.23",
+              "DoctoRelacionado": [
+                {
+                  "IdDocumento": "4a5d025b-813a-4acf-9f32-8fb61f4918ac",
+                  "Moneda": "USD",
+                  "Equivalencia": "0.045331",
+                  "NoParcialidad": "1",
+                  "ImporteSaldoAnterior": "41.76",
+                  "ImportePagado": "41.76",
+                  "ImporteSaldoInsoluto": "0.00",
+                  "ObjetoImpuesto": "02",
+                  "Impuestos": {
+                    "Retenciones": [],
+                    "Traslados": [
+                      {
+                        "Base": "36.00",
+                        "Impuesto": "002",
+                        "TipoFactor": "Tasa",
+                        "TasaOCuota": "0.160000",
+                        "Importe": "5.76"
+                      }
+                    ]
+                  }
+                }
+              ],
+              "Impuestos": {
+                "Retenciones": [],
+                "Traslados": [
+                  {
+                    "Base": "794.158522",
+                    "Impuesto": "002",
+                    "TipoFactor": "Tasa",
+                    "TasaOCuota": "0.160000",
+                    "Importe": "127.06"
+                  }
+                ]
+              }
+            },
+            {
+              "FechaPago": "2022-01-31T17:49:04",
+              "FormaPago": "17",
+              "Moneda": "JPY",
+              "TipoCambio": "0.16",
+              "Monto": "123",
+              "DoctoRelacionado": [
+                {
+                  "IdDocumento": "8ab4a638-3082-418c-b36a-972bfe4cc51f",
+                  "Moneda": "USD",
+                  "Equivalencia": "0.008076",
+                  "NoParcialidad": "1",
+                  "ImporteSaldoAnterior": "1.00",
+                  "ImportePagado": "1.00",
+                  "ImporteSaldoInsoluto": "0.00",
+                  "ObjetoImpuesto": "01"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "Nomina": [],
+      "ImpuestosLocales": [],
+      "ComercioExterior": [],
+      "CartaPorte": [],
+      "LeyendasFiscales": [],
+      "Donatarias": []
+    }
+  },
+  {
+    "Version": "4.0",
+    "Serie": "NON",
+    "Folio": "1201",
+    "Fecha": "2024-12-19T23:59:00",
+    "Sello": null,
+    "Certificado": null,
+    "NoCertificado": null,
+    "Subtotal": "153698.63",
+    "Descuento": "13688.99",
+    "Moneda": "MXN",
+    "Total": "140009.64",
+    "TipoComprobante": "N",
+    "Exportacion": "01",
+    "MetodoPago": "PUE",
+    "LugarExpedicion": "11000",
+    "CfdisRelacionados": [],
+    "Emisor": {
+      "Rfc": "EKU9003173C9",
+      "Nombre": "ESCUELA KEMPER URGATE",
+      "RegimenFiscal": "601"
+    },
+    "Receptor": {
+      "Rfc": "GOMI621115LN8",
+      "Nombre": "MARIA ISABEL GONZALEZ MERCADO",
+      "DomicilioFiscal": "67112",
+      "RegimenFiscal": "605",
+      "UsoCfdi": "CN01"
+    },
+    "Conceptos": [
+      {
+        "ClaveProdServ": "84111505",
+        "Cantidad": "1",
+        "ClaveUnidad": "ACT",
+        "Descripcion": "Pago de nómina",
+        "ValorUnitario": "153698.63",
+        "Importe": "153698.63",
+        "Descuento": "13688.99",
+        "ObjetoImpuesto": "01",
+        "InformacionAduanera": [],
+        "CuentaPredial": [],
+        "Parte": []
+      }
+    ],
+    "Complemento": {
+      "Pagos": [],
+      "Nomina": [
+        {
+          "TipoNomina": "O",
+          "FechaPago": "2024-12-19",
+          "FechaInicialPago": "2024-01-01",
+          "FechaFinalPago": "2024-12-31",
+          "NumeroDiasPagados": "365",
+          "TotalPercepciones": "153698.63",
+          "TotalDeducciones": "13688.99",
+          "Emisor": {
+            "RegistroPatronal": "B0611755106",
+            "RfcPatronOrigen": "SNR751223Q91"
+          },
+          "Receptor": {
+            "Curp": "GOMI621115MNLNRS00",
+            "FechaInicioRelacionLaboral": "2024-01-01",
+            "Antiguedad": "P11M31D",
+            "TipoContrato": "01",
+            "Sindicalizado": "No",
+            "TipoJornada": "01",
+            "TipoRegimen": "02",
+            "NoEmpleado": "9234",
+            "Departamento": "Negocios Monterrey",
+            "Puesto": "Analista de Información Corporativa",
+            "RiesgoPuesto": "1",
+            "PeriodicidadPago": "99",
+            "Banco": "036",
+            "CuentaBancaria": "50061774599",
+            "SalarioBaseCotizacion": "461.19",
+            "SalarioDiarioIntegrado": "461.19",
+            "ClaveEntidadFederativa": "NLE",
+            "Subcontratacion": []
+          },
+          "Percepciones": {
+            "TotalSueldos": "153698.63",
+            "TotalJubilacionPensionRetiro": "0",
+            "TotalGravado": "152070.08",
+            "TotalExento": "1628.55",
+            "Percepcion": [
+              {
+                "Tipo": "001",
+                "Clave": "001",
+                "Concepto": "Saldo Ordinario",
+                "ImporteGravado": "150000.00",
+                "ImporteExento": "0",
+                "HorasExtra": []
+              },
+              {
+                "Tipo": "021",
+                "Clave": "021",
+                "Concepto": "Prima vacacional",
+                "ImporteGravado": "2070.08",
+                "ImporteExento": "1628.55",
+                "HorasExtra": []
+              }
+            ]
+          },
+          "Deducciones": {
+            "TotalOtrasDeducciones": "0",
+            "TotalImpuestosRetenidos": "13688.99",
+            "Deduccion": [
+              {
+                "Tipo": "002",
+                "Clave": "002",
+                "Concepto": "ISR",
+                "Importe": "13688.99"
+              }
+            ]
+          },
+          "OtrosPagos": [],
+          "Incapacidades": []
+        }
+      ],
+      "ImpuestosLocales": [],
+      "ComercioExterior": [],
+      "CartaPorte": [],
+      "LeyendasFiscales": [],
+      "Donatarias": []
+    }
+  }
+]

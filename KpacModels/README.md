@@ -43,3 +43,6 @@ Console.WriteLine(xml);
 ### Work to future
 ✔ XML Validation
 ✔ XML Formatter
+
+git tag v1.0.31        
+                                git push origin v1.0.31

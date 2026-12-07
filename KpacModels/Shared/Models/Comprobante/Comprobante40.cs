@@ -1,11 +1,12 @@
 using System.Text.Json.Serialization;
 using System.Xml.Serialization;
 using KpacModels.Shared.Models.Constants;
+using KpacModels.Shared.XmlProcessing.Serializer;
 
 namespace KpacModels.Shared.Models.Comprobante;
 
-[XmlRoot(ElementName = "Comprobante", Namespace = Namespaces.CfdiLocation)]
-public class Comprobante40
+[XmlRoot(ElementName = "Comprobante")]
+public class Comprobante40 : NodoConEsquemas
 {
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     [JsonPropertyName("Factura")]
@@ -179,5 +180,46 @@ public class Comprobante40
         if (Complemento?.Nomina == null) 
             return false;
         return Complemento.Nomina.Count != 0;
+    }
+
+    protected override IEnumerable<EsquemaXml> ObtenerEsquemas()
+    {
+        yield return EsquemaXml.Comprobante40;
+
+        if (Complemento?.Pagos != null && Complemento.Pagos.Count > 0)
+        {
+            yield return EsquemaXml.Pagos20;
+        }
+        
+        if (Complemento?.Nomina != null && Complemento.Nomina.Count > 0)
+        {
+            yield return EsquemaXml.Nomina12;
+        }
+        
+        if (Complemento?.ComercioExterior != null && Complemento.ComercioExterior.Count > 0)
+        {
+            yield return EsquemaXml.ComercioExterior20;
+        }
+        
+        if (Complemento?.Donatarias != null && Complemento.Donatarias.Count > 0)
+        {
+            yield return EsquemaXml.Donatarias;
+        }
+        
+        if (Complemento?.CartaPorte != null && Complemento.CartaPorte.Count > 0)
+        {
+            yield return EsquemaXml.CartaPorte;
+        }
+        
+        if (Complemento?.LeyendasFiscales != null && Complemento.LeyendasFiscales.Count > 0)
+        {
+            yield return EsquemaXml.LeyendasFiscales;
+        }
+        
+        if (Complemento?.ImpuestosLocales != null && Complemento.ImpuestosLocales.Count > 0)
+        {
+            yield return EsquemaXml.ImpuestosLocales;
+        }
+        
     }
 }

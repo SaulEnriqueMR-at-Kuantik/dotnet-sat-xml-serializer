@@ -2,11 +2,12 @@ using System.Text.Json.Serialization;
 using System.Xml.Serialization;
 using KPac.Domain.Constants;
 using KpacModels.Shared.Models.Constants;
+using KpacModels.Shared.XmlProcessing.Serializer;
 
 namespace KpacModels.Shared.Models.TimbreFiscalDigital;
 
-[XmlRoot(ElementName = "TimbreFiscalDigital", Namespace = Namespaces.TfdLocation)]
-public class TimbreFiscalDigital11
+[XmlRoot(ElementName = "TimbreFiscalDigital")]
+public class TimbreFiscalDigital11 : NodoConEsquemas
 {
     [XmlAttribute(AttributeName = "Version")]
     [JsonPropertyName("Version")]
@@ -50,4 +51,20 @@ public class TimbreFiscalDigital11
     [XmlAttribute(AttributeName = "SelloCFD")]
     [JsonPropertyName("SelloCfd")]
     public string SelloCfd {  set; get; }
+    
+    
+
+    // XmlSerializer omite un xmlns:xsi "redundante" si la raíz ya lo declaró.
+    // Como en Nodo2 es obligatorio, se fuerza como atributo en el namespace de xmlns.
+    [XmlAttribute("xsi", Namespace = "http://www.w3.org/2000/xmlns/")]
+    public string XsiDecl { get; set; } = XsiNs;
+
+    public TimbreFiscalDigital11() => AplicarEsquemas(); // esquemas fijos
+
+    protected override IEnumerable<EsquemaXml> ObtenerEsquemas()
+    {
+        yield return EsquemaXml.TimbreFiscalDigital11;
+    }
+    
+    
 }

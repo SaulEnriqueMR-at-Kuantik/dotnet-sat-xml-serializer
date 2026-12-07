@@ -18,29 +18,26 @@ public static class CfdiSerializer
     /// <returns>String Xml or error</returns>
     public static string? CreateXml(Comprobante40 comprobante)
     {
-        
+        try
+        {
+            using var writer = new Utf8StringWriter();
+            var xmlWriter = XmlWriter.Create(writer);
             try
             {
-                using var writer = new Utf8StringWriter();
-                var xmlWriter = XmlWriter.Create(writer);
-                try
-                {
-                    var schemaLocations = SerializeXml(xmlWriter, null, comprobante);
-                    var xmlCompleto = ConvertUtils.AddSchemaLocation(writer.ToString(), schemaLocations);
-                    xmlCompleto = "<?xml version=\"1.0\" encoding=\"utf-8\"?>" + xmlCompleto;
-                    return xmlCompleto;
-                }
-                finally
-                {
-                    xmlWriter.Dispose();
-                }
+                var schemaLocations = SerializeXml(xmlWriter, null, comprobante);
+
+                return schemaLocations;
             }
-            catch (Exception ex)
+            finally
             {
-                Console.WriteLine(ex.Message);
+                xmlWriter.Dispose();
             }
+        }
+        catch (Exception ex)
+        {
             return null;
         }
+    }
 
     /// <summary>
     /// Parse Object Retenciones 2.0 to string XML
@@ -78,20 +75,31 @@ public static class CfdiSerializer
         if (retenciones != null)
         {
             var serializer = new XmlSerializer(typeof(Retenciones20));
-            //Crear los NameSpaces
+            /* //Crear los NameSpaces
             (namespaces, schemaLocations) = NamespacesLocation.BuildNameSpacesRetenciones(retenciones.Complemento);
 
             // Serializar el objeto a XML
-            serializer.Serialize(xmlWriter, retenciones, namespaces);
+            serializer.Serialize(xmlWriter, retenciones, namespaces); */
         }
         if (comprobante != null)
         {
             var serializer = new XmlSerializer(typeof(Comprobante40));
             //Crear los NameSpaces
-            (namespaces, schemaLocations) = NamespacesLocation.BuildNameSpacesComprobante(comprobante.Complemento, comprobante.Conceptos);
-
-            // Serializar el objeto a XML
-            serializer.Serialize(xmlWriter, comprobante, namespaces);
+            comprobante.AplicarEsquemas(); 
+            // (namespaces, schemaLocations) = NamespacesLocation.BuildNameSpacesComprobante(comprobante.Complemento, comprobante.Conceptos);
+            
+            var settings = new XmlWriterSettings
+            {
+                Indent = true,
+                Encoding = new UTF8Encoding(false) // UTF-8 sin BOM
+            };
+            using var ms = new MemoryStream();
+            using (var writer = XmlWriter.Create(ms, settings))
+            {
+                // Pasar raiz.Xmlns evita que el serializador agregue xmlns:xsd por su cuenta
+                serializer.Serialize(writer, comprobante, comprobante.Xmlns);
+            }
+            return Encoding.UTF8.GetString(ms.ToArray());
         }
         return schemaLocations;
     }
@@ -153,5 +161,30 @@ public static class CfdiSerializer
     private class Utf8StringWriter : StringWriter
     {
         public override Encoding Encoding => Encoding.UTF8;
+    }
+    
+    
+    public static class XmlHelper
+    {
+        private static readonly XmlSerializer Serializer = new(typeof(Comprobante40));
+
+        public static string Serializar(Comprobante40 raiz)
+        {
+            raiz.AplicarEsquemas(); // la lista pudo cambiar después del constructor
+
+            var settings = new XmlWriterSettings
+            {
+                Indent = true,
+                Encoding = new UTF8Encoding(false) // UTF-8 sin BOM
+            };
+
+            using var ms = new MemoryStream();
+            using (var writer = XmlWriter.Create(ms, settings))
+            {
+                // Pasar raiz.Xmlns evita que el serializador agregue xmlns:xsd por su cuenta
+                Serializer.Serialize(writer, raiz, raiz.Xmlns);
+            }
+            return Encoding.UTF8.GetString(ms.ToArray());
+        }
     }
 }
