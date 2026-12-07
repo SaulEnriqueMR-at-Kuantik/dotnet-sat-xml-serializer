@@ -87,12 +87,13 @@ public static class Namespaces
     //Schema Location para Pagos A Extranjeros 1.0
     public const string SchemaPagosAExtranjeros =
         " http://www.sat.gob.mx/esquemas/retencionpago/1/pagosaextranjeros http://www.sat.gob.mx/esquemas/retencionpago/1/pagosaextranjeros/pagosaextranjeros.xsd";
-        
+
+    public static string HidrocarburosPetroliferosPrefijo = "hidrocarburospetroliferos";
     //Namespace para Hidrocarburos Y Petroliferos 1.0
     public const string HidrocarburosPetroliferos = "http://www.sat.gob.mx/hidrocarburospetroliferos";
     //Schema Location para Hidrocarburos Y Petroliferos 1.0
     public const string SchemaHidrocarburosPetroliferos =
-        " http://www.sat.gob.mx/hidrocarburospetroliferos http://www.sat.gob.mx/sitio_internet/cfd/hidrocarburospetroliferos.xsd";
+        "http://www.sat.gob.mx/sitio_internet/cfd/hidrocarburospetroliferos.xsd";
 
 
     public const string DonatariasPrefijo = "donat";
@@ -100,5 +101,6 @@ public static class Namespaces
     public const string Donatarias11 = "http://www.sat.gob.mx/donat";
     // Schema Location para Donatarias 1.1
     public const string SchemaDonatarias11 = "http://www.sat.gob.mx/sitio_internet/cfd/donat/donat11.xsd";
+
     
 }

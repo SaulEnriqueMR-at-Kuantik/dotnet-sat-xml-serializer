@@ -26,4 +26,5 @@ public readonly record struct EsquemaXml(string Prefijo, string Namespace, strin
     public static EsquemaXml LeyendasFiscales =
         new(Namespaces.LeyendasPrefijo, Namespaces.Leyendas10, Namespaces.SchemaLeyendas);
     public static EsquemaXml ImpuestosLocales = new(Namespaces.ImpuestosLocPrefijo, Namespaces.ImpuestosLocales10, Namespaces.SchemaImpuestos);
+    public static EsquemaXml HidrocarburosPetroliferos = new(Namespaces.HidrocarburosPetroliferosPrefijo, Namespaces.HidrocarburosPetroliferos, Namespaces.SchemaHidrocarburosPetroliferos);
 }

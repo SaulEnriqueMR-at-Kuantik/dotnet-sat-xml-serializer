@@ -220,6 +220,17 @@ public class Comprobante40 : NodoConEsquemas
         {
             yield return EsquemaXml.ImpuestosLocales;
         }
-        
+
+
+        var conceptos = Conceptos;
+
+        foreach (var concepto in conceptos)
+        {
+            if (concepto.ComplementoConcepto?.HidrocarburosPetroliferos != null && concepto.ComplementoConcepto?.HidrocarburosPetroliferos.Count > 0)
+            {
+                yield return EsquemaXml.HidrocarburosPetroliferos;
+                break;
+            }
+        }
     }
 }

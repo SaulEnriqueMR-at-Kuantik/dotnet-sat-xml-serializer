@@ -484,5 +484,105 @@
       "LeyendasFiscales": [],
       "Donatarias": []
     }
+  },
+  {
+    "Version": "4.0",
+    "Serie": "SW N8N Examples",
+    "Folio": "227",
+    "Fecha": "2026-10-29T10:37:04",
+    "Sello": "lRakldxQjHDrCMpjGMdHC3HY3AN+Opqaqid5L9TBDvRl1F3/ZO87sgeuzMnZQw63T3kiQWqqfuPDE3IMHy4rTq+JLwJEY9/yY3F1HeZQHYdK8n9I+XBJVBoLGOOR8xX45Yjx2YTUA99IsR7VVvbtO4I0ZGdcG0ZCsUajP/DWjSe3JL+qu8aNry+6SD8a+akzRRyud+xe+Xcs/HxVQaSsfAkeM5UtcgeVGWa5diRTTfXgJm2QjaEw7kMSUZuorryKq0s7U/kXX0lQnBUab93Fn9Pm5Y5D98TyUZ4T+0G3TSgNHGlpVUwpBBi4YdgT/vCqYM7cbQ/v/0czPrDYArwTOA==",
+    "FormaPago": "03",
+    "Certificado": "MIIFsDCCA5igAwIBAgIUMzAwMDEwMDAwMDA1MDAwMDM0MTYwDQYJKoZIhvcNAQELBQAwggErMQ8wDQYDVQQDDAZBQyBVQVQxLjAsBgNVBAoMJVNFUlZJQ0lPIERFIEFETUlOSVNUUkFDSU9OIFRSSUJVVEFSSUExGjAYBgNVBAsMEVNBVC1JRVMgQXV0aG9yaXR5MSgwJgYJKoZIhvcNAQkBFhlvc2Nhci5tYXJ0aW5lekBzYXQuZ29iLm14MR0wGwYDVQQJDBQzcmEgY2VycmFkYSBkZSBjYWxpejEOMAwGA1UEEQwFMDYzNzAxCzAJBgNVBAYTAk1YMRkwFwYDVQQIDBBDSVVEQUQgREUgTUVYSUNPMREwDwYDVQQHDAhDT1lPQUNBTjERMA8GA1UELRMIMi41LjQuNDUxJTAjBgkqhkiG9w0BCQITFnJlc3BvbnNhYmxlOiBBQ0RNQS1TQVQwHhcNMjMwNTE4MTE0MzUxWhcNMjcwNTE4MTE0MzUxWjCB1zEnMCUGA1UEAxMeRVNDVUVMQSBLRU1QRVIgVVJHQVRFIFNBIERFIENWMScwJQYDVQQpEx5FU0NVRUxBIEtFTVBFUiBVUkdBVEUgU0EgREUgQ1YxJzAlBgNVBAoTHkVTQ1VFTEEgS0VNUEVSIFVSR0FURSBTQSBERSBDVjElMCMGA1UELRMcRUtVOTAwMzE3M0M5IC8gVkFEQTgwMDkyN0RKMzEeMBwGA1UEBRMVIC8gVkFEQTgwMDkyN0hTUlNSTDA1MRMwEQYDVQQLEwpTdWN1cnNhbCAxMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAtmecO6n2GS0zL025gbHGQVxznPDICoXzR2uUngz4DqxVUC/w9cE6FxSiXm2ap8Gcjg7wmcZfm85EBaxCx/0J2u5CqnhzIoGCdhBPuhWQnIh5TLgj/X6uNquwZkKChbNe9aeFirU/JbyN7Egia9oKH9KZUsodiM/pWAH00PCtoKJ9OBcSHMq8Rqa3KKoBcfkg1ZrgueffwRLws9yOcRWLb02sDOPzGIm/jEFicVYt2Hw1qdRE5xmTZ7AGG0UHs+unkGjpCVeJ+BEBn0JPLWVvDKHZAQMj6s5Bku35+d/MyATkpOPsGT/VTnsouxekDfikJD1f7A1ZpJbqDpkJnss3vQIDAQABox0wGzAMBgNVHRMBAf8EAjAAMAsGA1UdDwQEAwIGwDANBgkqhkiG9w0BAQsFAAOCAgEAFaUgj5PqgvJigNMgtrdXZnbPfVBbukAbW4OGnUhNrA7SRAAfv2BSGk16PI0nBOr7qF2mItmBnjgEwk+DTv8Zr7w5qp7vleC6dIsZFNJoa6ZndrE/f7KO1CYruLXr5gwEkIyGfJ9NwyIagvHHMszzyHiSZIA850fWtbqtythpAliJ2jF35M5pNS+YTkRB+T6L/c6m00ymN3q9lT1rB03YywxrLreRSFZOSrbwWfg34EJbHfbFXpCSVYdJRfiVdvHnewN0r5fUlPtR9stQHyuqewzdkyb5jTTw02D2cUfL57vlPStBj7SEi3uOWvLrsiDnnCIxRMYJ2UA2ktDKHk+zWnsDmaeleSzonv2CHW42yXYPCvWi88oE1DJNYLNkIjua7MxAnkNZbScNw01A6zbLsZ3y8G6eEYnxSTRfwjd8EP4kdiHNJftm7Z4iRU7HOVh79/lRWB+gd171s3d/mI9kte3MRy6V8MMEMCAnMboGpaooYwgAmwclI2XZCczNWXfhaWe0ZS5PmytD/GDpXzkX0oEgY9K/uYo5V77NdZbGAjmyi8cE2B2ogvyaN2XfIInrZPgEffJ4AB7kFA2mwesdLOCh0BLD9itmCve3A1FGR4+stO2ANUoiI3w3Tv2yQSg4bjeDlJ08lXaaFCLW2peEXMXjQUk7fmpb5MNuOUTW6BE=",
+    "NoCertificado": "30001000000500003416",
+    "Subtotal": "50000.00",
+    "Moneda": "MXN",
+    "Total": "58000.00",
+    "TipoComprobante": "I",
+    "Exportacion": "01",
+    "MetodoPago": "PUE",
+    "LugarExpedicion": "06600",
+    "CfdisRelacionados": [],
+    "Emisor": {
+      "Rfc": "EKU9003173C9",
+      "Nombre": "ESCUELA KEMPER URGATE",
+      "RegimenFiscal": "601"
+    },
+    "Receptor": {
+      "Rfc": "URE180429TM6",
+      "Nombre": "UNIVERSIDAD ROBOTICA ESPAÑOLA",
+      "DomicilioFiscal": "86991",
+      "RegimenFiscal": "601",
+      "UsoCfdi": "G01"
+    },
+    "Conceptos": [
+      {
+        "ClaveProdServ": "15101514",
+        "NoIdentificacion": "COMB-001",
+        "Cantidad": "5000",
+        "ClaveUnidad": "LTR",
+        "Unidad": "Litro",
+        "Descripcion": "Gasolina regular",
+        "ValorUnitario": "10.00",
+        "Importe": "50000.00",
+        "ObjetoImpuesto": "02",
+        "Impuestos": {
+          "Traslados": [
+            {
+              "Base": "50000.00",
+              "Impuesto": "002",
+              "TipoFactor": "Tasa",
+              "TasaOCuota": "0.160000",
+              "Importe": "8000.00"
+            }
+          ],
+          "Retenciones": []
+        },
+        "InformacionAduanera": [],
+        "CuentaPredial": [],
+        "Parte": [],
+        "ComplementoConcepto": {
+          "HidrocarburosPetroliferos": [
+            {
+              "Version": "1.0",
+              "TipoPermiso": "PER03",
+              "NoPermiso": "PL/364/DIS/OM/2015",
+              "Clave": "15101514",
+              "Subproducto": "SP16"
+            }
+          ]
+        }
+      }
+    ],
+    "Impuestos": {
+      "Retenciones": [],
+      "Traslados": [
+        {
+          "Base": "50000.00",
+          "Impuesto": "002",
+          "TipoFactor": "Tasa",
+          "TasaOCuota": "0.160000",
+          "Importe": "8000.00"
+        }
+      ],
+      "TotalImpuestosTrasladados": "8000.00"
+    },
+    "Complemento": {
+      "TimbreFiscalDigital": {
+        "Version": "1.1",
+        "Uuid": "d0b2ce86-aec0-431a-b7d9-093cfcde01be",
+        "FechaTimbrado": "2026-10-29T11:37:04",
+        "RfcProvCertif": "SPR190613I52",
+        "NoCertificadoSat": "30001000000500003456",
+        "SelloSat": "IOq2yPXcMw/Fh3UxtHQRTfeTVd8duBWi29aCGpqq3r/wvgmziTbRuw6jOZiidjlxDkPgZ5NbcwDAdAgWMBykumgsHeQc3T30BdggDspHG0Ss+mc2YulV5k2ZoTNsD3EanbpZK6jisIAMJOYVKsh88dcKavook8h0bjRfo2s4ORgQez4WfJXgv6/wBM4gfGjX1nMwwT2w82ZEQbKNoqc3noMCe5Nn4ItbRenO+g7Ph5awHLOWlHwix2l9VqxpvwTx1STHg2W20iPTWQ04e3vyZv7tGDjtSu/I6kri+/ddpTH7D7jOcNRbZkGLPcHGx6pJIFkl10vSsHYhdNZ4SVOSrA==",
+        "SelloCfd": "lRakldxQjHDrCMpjGMdHC3HY3AN+Opqaqid5L9TBDvRl1F3/ZO87sgeuzMnZQw63T3kiQWqqfuPDE3IMHy4rTq+JLwJEY9/yY3F1HeZQHYdK8n9I+XBJVBoLGOOR8xX45Yjx2YTUA99IsR7VVvbtO4I0ZGdcG0ZCsUajP/DWjSe3JL+qu8aNry+6SD8a+akzRRyud+xe+Xcs/HxVQaSsfAkeM5UtcgeVGWa5diRTTfXgJm2QjaEw7kMSUZuorryKq0s7U/kXX0lQnBUab93Fn9Pm5Y5D98TyUZ4T+0G3TSgNHGlpVUwpBBi4YdgT/vCqYM7cbQ/v/0czPrDYArwTOA=="
+      },
+      "Pagos": [],
+      "Nomina": [],
+      "ImpuestosLocales": [],
+      "ComercioExterior": [],
+      "CartaPorte": [],
+      "LeyendasFiscales": [],
+      "Donatarias": []
+    }
   }
 ]
