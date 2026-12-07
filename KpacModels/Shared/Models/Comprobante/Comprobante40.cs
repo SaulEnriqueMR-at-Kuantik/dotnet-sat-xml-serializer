@@ -5,7 +5,7 @@ using KpacModels.Shared.XmlProcessing.Serializer;
 
 namespace KpacModels.Shared.Models.Comprobante;
 
-[XmlRoot(ElementName = "Comprobante")]
+[XmlRoot(ElementName = "Comprobante", Namespace =  Namespaces.CfdiLocation)]
 public class Comprobante40 : NodoConEsquemas
 {
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
