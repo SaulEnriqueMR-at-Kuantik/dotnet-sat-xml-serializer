@@ -3,6 +3,7 @@ using System.Xml.Serialization;
 using KPac.Domain.Constants;
 using KpacModels.Shared.Models.Constants;
 using KpacModels.Shared.XmlProcessing.Serializer;
+using MongoDB.Bson.Serialization.Attributes;
 
 namespace KpacModels.Shared.Models.TimbreFiscalDigital;
 
@@ -56,6 +57,8 @@ public class TimbreFiscalDigital11 : NodoConEsquemas
 
     // XmlSerializer omite un xmlns:xsi "redundante" si la raíz ya lo declaró.
     // Como en Nodo2 es obligatorio, se fuerza como atributo en el namespace de xmlns.
+    [JsonIgnore]
+    [BsonIgnore]
     [XmlAttribute("xsi", Namespace = "http://www.w3.org/2000/xmlns/")]
     public string XsiDecl { get; set; } = XsiNs;
 
