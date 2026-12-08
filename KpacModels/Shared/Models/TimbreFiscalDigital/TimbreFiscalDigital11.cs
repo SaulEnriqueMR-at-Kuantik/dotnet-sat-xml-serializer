@@ -6,7 +6,7 @@ using KpacModels.Shared.XmlProcessing.Serializer;
 
 namespace KpacModels.Shared.Models.TimbreFiscalDigital;
 
-[XmlRoot(ElementName = "TimbreFiscalDigital")]
+[XmlRoot(ElementName = "TimbreFiscalDigital", Namespace = Namespaces.TfdLocation)]
 public class TimbreFiscalDigital11 : NodoConEsquemas
 {
     [XmlAttribute(AttributeName = "Version")]

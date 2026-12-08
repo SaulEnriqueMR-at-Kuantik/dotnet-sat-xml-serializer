@@ -17,5 +17,13 @@ public static class FileHelper
 
         List<Comprobante40>? comprobantes = JsonSerializer.Deserialize<List<Comprobante40>>(jsonString, options);
         return comprobantes;
-    } 
+    }
+
+    public static string GetTFD()
+    {
+        string filePath = "./Data/tfd.xml";
+        string jsonString = File.ReadAllText(Path.Combine(Directory.GetCurrentDirectory(), filePath));
+
+        return jsonString;
+    }
 }

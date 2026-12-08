@@ -39,4 +39,8 @@
       </Resource>
     </ItemGroup>
 
+    <ItemGroup>
+      <Content Include="bin\Debug\net8.0\Data\tfd.xml" />
+    </ItemGroup>
+
 </Project>

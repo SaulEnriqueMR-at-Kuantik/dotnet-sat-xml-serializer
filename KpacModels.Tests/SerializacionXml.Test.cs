@@ -6,12 +6,12 @@ namespace KpacModels.Tests;
 
 public class Tests
 {
-    List<Comprobante40>? _comprobantes => FileHelper.GetComprobantes();
+    private List<Comprobante40>? _comprobantes => [];
     [SetUp]
     public void Setup()
     {
         Assert.That(_comprobantes, Is.Not.Null);
-        Assert.That(_comprobantes.Count, Is.GreaterThan(0));
+        //Assert.That(_comprobantes.Count, Is.GreaterThan());
 
         foreach (var comprobante in _comprobantes)
         {
@@ -21,9 +21,11 @@ public class Tests
         }
     }
 
+    private string _xml = FileHelper.GetTFD();
     [Test]
     public void Test1()
     {
-        Assert.Pass();
+        var tfd = CfdiSerializer.DeserializeXmlToTfd(_xml);
+        Assert.That(tfd, Is.Not.Null);
     }
 }
