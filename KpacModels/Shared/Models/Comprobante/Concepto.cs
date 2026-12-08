@@ -1,9 +1,12 @@
 using System.Text.Json.Serialization;
 using System.Xml.Serialization;
 using KpacModels.Shared.Models.Constants;
+using MongoDB.Bson.Serialization.Attributes;
 
 namespace KpacModels.Shared.Models.Comprobante;
 
+
+[BsonIgnoreExtraElements]
 public class Concepto
 {
     // [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
@@ -22,17 +25,13 @@ public class Concepto
     [XmlAttribute(AttributeName = "Cantidad")]
     [JsonPropertyName("Cantidad")]
     public string Cantidad { get; set; }
-    
-    [XmlIgnore]
-    [JsonPropertyName("SrcCantidad")]
-    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
-    public decimal? SrcCantidad { get; set; }
+
     
     [XmlAttribute(AttributeName = "ClaveUnidad")]
     [JsonPropertyName("ClaveUnidad")]
     public string ClaveUnidad { get; set; }
 
-     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     [JsonPropertyName("Unidad")]
     [XmlAttribute(AttributeName = "Unidad")]
     public string? Unidad { get; set; }
@@ -45,29 +44,16 @@ public class Concepto
     [JsonPropertyName("ValorUnitario")]
     public string ValorUnitario { get; set; }
     
-    [XmlIgnore]
-    [JsonPropertyName("SrcValorUnitario")]
-     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
-    public decimal? SrcValorUnitario { get; set; }
 
     [XmlAttribute(AttributeName = "Importe")]
     [JsonPropertyName("Importe")]
     public string Importe { get; set; }
-    
-    [XmlIgnore]
-    [JsonPropertyName("SrcImporte")]
-    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingDefault)]
-    public decimal SrcImporte {  get; set; }
+ 
     
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     [JsonPropertyName("Descuento")]
     [XmlAttribute(AttributeName = "Descuento")]
     public string? Descuento { get; set; }
-    
-    [XmlIgnore]
-    [JsonPropertyName("SrcDescuento")]
-    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingDefault)]
-    public decimal? SrcDescuento {  get; set; }
     
     [XmlAttribute(AttributeName = "ObjetoImp")]
     [JsonPropertyName("ObjetoImpuesto")]
